@@ -2,7 +2,7 @@
 
 Code and data for the ESA 2026 project (UE24EC342AB4).
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-username>/mode-selective-junction-esa2026/blob/main/ESA_mode_selective_junction_code.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/a-1t/mode-selective-junction-esa2026/blob/main/ESA_mode_selective_junction_code.ipynb)
 
 ## Contents
 | Path | Description |
